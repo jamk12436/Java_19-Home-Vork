@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: fuchsia;
+    padding: 20px;
+}
+
+
+.colors{
+    display: flex;
+    gap: 10px;
+}
+
+    
+.color {
+    width: 26px;
+    height: 26px;
+    border-radius: 50% ;
+    border: 1px solid  aquamarine;
+}
+
+.black-color{
+    background-color: black;
+}
+.pink-color{
+    background-color: pink;
+}
+.green-mist{
+    background-color: green;
+}
+
+ .buttons {
+    border: 1px solid firebrick;
+    border-radius: 20px;
+    padding: 10px 20px;
+    width: 560px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom:40px;
+    margin: 20px;
+ }
+
+    .buttons button {
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    }
+
+    .buttons button.active{
+    background-color: green;
+    color: white;
+    border-radius: 30px;
+    padding: 5px 10px;
+  }
+
+  .tecno1, .tecno2, .tecno3, .tecno4 {
+    display: none;
+  }
+  .tecno1.active, .tecno2.active, .tecno3.active, .tecno4.active {
+    display: block;
+  }
+
+  img {
+    border-radius: 10px;
+    margin: 0px 35px;
+  }
